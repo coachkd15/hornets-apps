@@ -1,0 +1,28 @@
+{
+ "id": "./?app=ad",
+ "name": "AD Command Center",
+ "short_name": "AD Center",
+ "start_url": "./?go",
+ "scope": "./",
+ "display": "standalone",
+ "background_color": "#F4F7F0",
+ "theme_color": "#F4F7F0",
+ "icons": [
+  {
+   "src": "icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  },
+  {
+   "src": "maskable-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "maskable"
+  }
+ ]
+}
